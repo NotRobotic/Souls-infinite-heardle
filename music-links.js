@@ -6,147 +6,147 @@ var musicListWithLinks = [
     //      "Until the Next Adventure [Game Over] - Etrian Odyssey 3: The Drowned City",
     //  },
     {
-        url: "https://soundcloud.com/beignet1/the-tale-unfolds-opening",
+        url: "https://soundcloud.com/user-485045618/demons-souls",
         answer: 0,
     },
     {
-        url: "https://soundcloud.com/beignet1/cityscape-thy-name-has-been",
+        url: "https://soundcloud.com/user-485045618/the-beginning",
         answer: 1,
     },
     {
-        url: "https://soundcloud.com/beignet1/labyrinth-i-emerald-grove",
+        url: "https://soundcloud.com/user-485045618/tales-of-old",
         answer: 2,
     },
     {
-        url: "https://soundcloud.com/beignet1/strife-first-strike-normal",
+        url: "https://soundcloud.com/user-485045618/maiden-in-black",
         answer: 3,
     },
     {
-        url: "https://soundcloud.com/beignet1/labyrinth-ii-primitive-jungle",
+        url: "https://soundcloud.com/user-485045618/the-nexus",
         answer: 4,
     },
     {
-        url: "https://soundcloud.com/beignet1/cityscape-roadside-trees",
+        url: "https://soundcloud.com/user-485045618/phalanx-1",
         answer: 5,
     },
     {
-        url: "https://soundcloud.com/beignet1/battlefield-a-storm-ahead-foe",
+        url: "https://soundcloud.com/user-485045618/tower-knight",
         answer: 6,
     },
     {
-        url: "https://soundcloud.com/beignet1/cityscape-lounge-with-talks-of",
+        url: "https://soundcloud.com/user-485045618/penetrator",
         answer: 7,
     },
     {
-        url: "https://soundcloud.com/beignet1/labyrinth-iii-azure-rainforest",
+        url: "https://soundcloud.com/user-485045618/old-king-allant",
         answer: 8,
     },
     {
-        url: "https://soundcloud.com/beignet1/scene-red-and-black-event-fear",
+        url: "https://soundcloud.com/user-485045618/adjudicator",
         answer: 9,
     },
     {
-        url: "https://soundcloud.com/beignet1/battlefield-drenched-in-red",
+        url: "https://soundcloud.com/user-485045618/old-hero",
         answer: 10,
     },
     {
-        url: "https://soundcloud.com/beignet1/cityscape-feast-with-reverence",
+        url: "https://soundcloud.com/user-485045618/storm-king",
         answer: 11,
     },
     {
-        url: "https://soundcloud.com/beignet1/labyrinth-iv-sandy-barrens",
+        url: "https://soundcloud.com/user-485045618/fools-idol",
         answer: 12,
     },
     {
-        url: "https://soundcloud.com/beignet1/strife-kill-or-be-killed",
+        url: "https://soundcloud.com/user-485045618/maneater",
         answer: 13,
     },
     {
-        url: "https://soundcloud.com/beignet1/labyrinth-v-lost-shinjuku",
+        url: "https://soundcloud.com/user-485045618/old-monk",
         answer: 14,
     },
     {
-        url: "https://soundcloud.com/beignet1/battlefield-the-two-towers-ren",
+        url: "https://soundcloud.com/user-485045618/leechmonger",
         answer: 15,
     },
     {
-        url: "https://soundcloud.com/beignet1/scene-blue-and-white-event",
+        url: "https://soundcloud.com/user-485045618/dirty-colossus",
         answer: 16,
     },
     {
-        url: "https://soundcloud.com/beignet1/battlefield-the-throne-of",
+        url: "https://soundcloud.com/user-485045618/maiden-astraea",
         answer: 17,
     },
     {
-        url: "https://soundcloud.com/beignet1/heroes-are-born-and-the-story",
+        url: "https://soundcloud.com/user-485045618/armor-spider",
         answer: 18,
     },
     {
-        url: "https://soundcloud.com/beignet1/cityscape-the-bird-atop-the",
+        url: "https://soundcloud.com/user-485045618/flamelurker",
         answer: 19,
     },
     {
-        url: "https://soundcloud.com/beignet1/labyrinth-vi-claret-hollows",
+        url: "https://soundcloud.com/user-485045618/dragon-god",
         answer: 20,
     },
     {
-        url: "https://soundcloud.com/beignet1/strife-rapture-normal-battle",
+        url: "https://soundcloud.com/user-485045618/the-old-one",
         answer: 21,
     },
     {
-        url: "https://soundcloud.com/beignet1/battlefield-to-fall-is-fair",
+        url: "https://soundcloud.com/user-485045618/the-old-one",
         answer: 22,
     },
     {
-        url: "https://soundcloud.com/beignet1/400-your-adventures-end-ending",
+        url: "https://soundcloud.com/user-485045618/the-old-one",
         answer: 23,
     },
     {
-        url: "https://soundcloud.com/beignet1/until-a-new-dawn-game-over",
+        url: "https://soundcloud.com/thelittleswad/demons-souls-ost-character-creation-music-unreleased-track-hd",
         answer: 24,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/now-begin-your-adventure",
+        url: "https://soundcloud.com/praise-the-music/prologue",
         answer: 25,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/cityscape-the-ones-engraved-in",
+        url: "https://soundcloud.com/praise-the-music/firelink-shrine",
         answer: 26,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/labyrinth-i-primitive-jungle",
+        url: "https://soundcloud.com/praise-the-music/taurus-demon",
         answer: 27,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/battlefield-first-battle",
+        url: "https://soundcloud.com/praise-the-music/bell-gargoyle",
         answer: 28,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/cityscape-land-spread-up-north",
+        url: "https://soundcloud.com/praise-the-music/gaping-dragon",
         answer: 29,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/labyrinth-ii-auburn-thicket",
+        url: "https://soundcloud.com/praise-the-music/pinwheel",
         answer: 30,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/scene-blood-and-darkness-event",
+        url: "https://soundcloud.com/praise-the-music/chaos-witch-quelaag",
         answer: 31,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/battlefield-gust-of-death-foe",
+        url: "https://soundcloud.com/praise-the-music/daughters-of-chaos",
         answer: 32,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/cityscape-the-wind-shall",
+        url: "https://soundcloud.com/praise-the-music/iron-golem",
         answer: 33,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/labyrinth-iii-frozen-grounds",
+        url: "https://soundcloud.com/praise-the-music/crossbreed-priscilla",
         answer: 34,
     },
     {
-        url: "https://soundcloud.com/5038p00iul/battlefield-guardian-of-the",
+        url: "https://soundcloud.com/praise-the-music/great-grey-wolf-sif",
         answer: 35,
     },
     {
