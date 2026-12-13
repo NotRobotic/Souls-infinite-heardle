@@ -1,5 +1,5 @@
 // Set to [] if you don't want to use the tag system
-const allTags = ["Battle", "City", "Dungeon", "Event"];
+const allTags = [];
 
 // You can remove the attributes "tags" if you set allTags to []
 var musicNameList = [
@@ -8,2266 +8,3196 @@ var musicNameList = [
   // Source to unofficial names: 
   // - https://www.squareenixmusic.com/albums/s/sekaiju.shtml
   // - https://www.youtube.com/playlist?list=PLFABB402B4A9DA2B9
+[
   {
-    id: 0,
-    name: "The Tale Unfolds",
-    help: "Opening",
-    game: "Etrian Odyssey 1",
-    unofficial: "Spinning the Tale",
-    tags: ["Event"]
+    "id": 0,
+    "name": "Demon's Souls",
+    "help": "Title screen",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Demon's Souls",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 1,
-    name: "Cityscape: Thy Name Has Been Etched in the Hundredth Volume!",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey 1",
-    unofficial: "Town: That Name Was Engraved Into the 100th Volume!",
-    tags: ["City"]
+    "id": 1,
+    "name": "The Beginning",
+    "help": "Opening cinematic",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "The Beginning",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 2,
-    name: "Labyrinth I: Emerald Grove",
-    help: "1st Stratum Dungeon 1F~5F",
-    game: "Etrian Odyssey 1",
-    unofficial: "Labyrinth I: The Green Green Woodlands",
-    tags: ["Dungeon"]
+    "id": 2,
+    "name": "Tales of Old",
+    "help": "Story cinematic",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Tales of Old",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 3,
-    name: "Strife: First Strike",
-    help: "Normal Battle: 1st Part",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battle: Initial Strike",
-    tags: ["Battle"]
+    "id": 3,
+    "name": "Maiden in Black",
+    "help": "Maiden in Black theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Maiden in Black",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 4,
-    name: "Labyrinth II: Primitive Jungle",
-    help: "2nd Stratum Dungeon 6F~10F",
-    game: "Etrian Odyssey 1",
-    unofficial: "Labyrinth II: The Vast Primeval Hidden Grove",
-    tags: ["Dungeon"]
+    "id": 4,
+    "name": "The Nexus",
+    "help": "Nexus hub",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "The Nexus",
+    "tags": [
+      "City"
+    ]
   },
   {
-    id: 5,
-    name: "Cityscape: Roadside Trees Outside the Window",
-    help: "Etrian Square: Day 1",
-    game: "Etrian Odyssey 1",
-    unofficial: "Town: The Roadside Trees Outside The Window",
-    tags: ["City"]
+    "id": 5,
+    "name": "Phalanx",
+    "help": "Phalanx boss battle",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Phalanx",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 6,
-    name: "Battlefield: A Storm Ahead",
-    help: "FOE Battle",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battlefield: A Sudden Gust of Wind Before Your Eyes",
-    tags: ["Battle"]
+    "id": 6,
+    "name": "Tower Knight",
+    "help": "Tower Knight and Penetrator boss battles",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Tower Knight / Penetrator",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 7,
-    name: "Cityscape: Lounge with Talks of Tomorrow",
-    help: "Etrian Square: Night",
-    game: "Etrian Odyssey 1",
-    unofficial: "Town: The Lounge Where We Speak of Tomorrow",
-    tags: ["City"]
+    "id": 7,
+    "name": "Vanguard",
+    "help": "Tutorial Vanguard boss battle",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Vanguard Demon",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 8,
-    name: "Labyrinth III: Azure Rainforest",
-    help: "3rd Stratum Dungeon 11F~15F",
-    game: "Etrian Odyssey 1",
-    unofficial: "Labyrinth III: The Thousand Year Old Blue Woodlands",
-    tags: ["Dungeon"]
+    "id": 8,
+    "name": "Old King Allant",
+    "help": "False King Allant boss battle",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "False King Allant",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 9,
-    name: "Scene: Red and Black",
-    help: "Event: Fear",
-    game: "Etrian Odyssey 1",
-    unofficial: "Scene: Red and Black",
-    tags: ["Event"]
+    "id": 9,
+    "name": "Old Hero",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Old Hero",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 10,
-    name: "Battlefield: Drenched in Red",
-    help: "Boss Battle",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battlefield: Dyed in Blood",
-    tags: ["Battle"]
+    "id": 10,
+    "name": "Storm King",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Storm King",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 11,
-    name: "Cityscape: Feast with Reverence",
-    help: "Radha Hall",
-    game: "Etrian Odyssey 1",
-    unofficial: "Town: Festival of Worship",
-    tags: ["City"]
+    "id": 11,
+    "name": "Adjudicator",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Adjudicator",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 12,
-    name: "Labyrinth IV: Sandy Barrens",
-    help: "4th Stratum Dungeon 16F~20F",
-    game: "Etrian Odyssey 1",
-    unofficial: "Labyrinth IV: The Withered Forest",
-    tags: ["Dungeon"]
+    "id": 12,
+    "name": "Fool's Idol",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Fool's Idol",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 13,
-    name: "Strife: Kill or be Killed",
-    help: "Normal Battle: 2nd Part",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battle: Destruction Begets Decay",
-    tags: ["Battle"]
+    "id": 13,
+    "name": "Maneater",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Maneater",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 14,
-    name: "Labyrinth V: Lost Shinjuku",
-    help: "5th Stratum Dungeon 21F~25F",
-    game: "Etrian Odyssey 1",
-    unofficial: "Labyrinth V: The Capital of Shinjuku",
-    tags: ["Dungeon"]
+    "id": 14,
+    "name": "Old Monk",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Old Monk",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 15,
-    name: "Battlefield: The Two Towers",
-    help: "Ren & Tlachtga Battle",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battlefield: Rising Again",
-    tags: ["Battle"]
+    "id": 15,
+    "name": "Dirty Colossus",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Dirty Colossus",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 16,
-    name: "Scene: Blue and White",
-    help: "Event: Truth",
-    game: "Etrian Odyssey 1",
-    unofficial: "Scene: Blue and White",
-    tags: ["Event"]
+    "id": 16,
+    "name": "Leechmonger",
+    "help": "Leechmonger boss battle",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Leech Monger",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 17,
-    name: "Battlefield: The Throne of Heaven and Earth",
-    help: "Last Boss Battle",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battlefield: Throne of Creation",
-    tags: ["Battle"]
+    "id": 17,
+    "name": "Maiden Astraea",
+    "help": "Maiden Astraea and Garl Vinland",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Maiden Astraea",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 18,
-    name: "Heroes are Born, And the Story Continues",
-    help: "Ending 1",
-    game: "Etrian Odyssey 1",
-    unofficial: "The Story of the Hero's Birth Continues",
-    tags: ["Event"]
+    "id": 18,
+    "name": "Dragon God",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Dragon God",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 19,
-    name: "Cityscape: The Bird Atop the Gable",
-    help: "Etrian Square: Day 2",
-    game: "Etrian Odyssey 1",
-    unofficial: "Town: Bird-Shaped Vane on the Roof",
-    tags: ["City"]
+    "id": 19,
+    "name": "Flamelurker",
+    "help": "Boss or combat theme",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Flamelurker",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 20,
-    name: "Labyrinth VI: Claret Hollows",
-    help: "6th Stratum Dungeon 26F~30F",
-    game: "Etrian Odyssey 1",
-    unofficial: "Labyrinth VI: The Cavern of True Red",
-    tags: ["Dungeon"]
+    "id": 20,
+    "name": "Armor Spider",
+    "help": "Armor Spider boss battle",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Armour Spider",
+    "tags": [
+      "Battle"
+    ]
   },
   {
-    id: 21,
-    name: "Strife: Rapture",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battle: Ecstasy",
-    tags: ["Battle"]
+    "id": 21,
+    "name": "The Old One",
+    "help": "The Old One sequence",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "The Old One",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 22,
-    name: "Battlefield: To Fall Is Fair",
-    help: "Secret Boss Battle",
-    game: "Etrian Odyssey 1",
-    unofficial: "Battlefield: Scatter About",
-    tags: ["Battle"]
+    "id": 22,
+    "name": "One Who Craves Souls",
+    "help": "Ending music",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "One Who Craves Souls",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 23,
-    name: "400: Your Adventures End",
-    help: "Ending 2",
-    game: "Etrian Odyssey 1",
-    unofficial: "400: Your Adventure Has Ended",
-    tags: ["Event"]
+    "id": 23,
+    "name": "Return to Slumber",
+    "help": "Credits",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Return to Slumber",
+    "tags": [
+      "Event"
+    ]
   },
   {
-    id: 24,
-    name: "Until a New Dawn",
-    help: "Game Over",
-    game: "Etrian Odyssey 1",
-    unofficial: "Until the Dawn of Another New Morning",
-    tags: ["Event"]
+    "id": 24,
+    "name": "Souls of Mist",
+    "help": "Character creation (unreleased on the original album)",
+    "game": "Demon's Souls (2009)",
+    "unofficial": "Character Creation",
+    "tags": [
+      "Event"
+    ]
   },
+  {
+    "id": 25,
+    "name": "Prologue",
+    "help": "Opening cinematic",
+    "game": "Dark Souls",
+    "unofficial": "Prologue",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Firelink Shrine",
+    "help": "Firelink Shrine hub",
+    "game": "Dark Souls",
+    "unofficial": "Firelink Shrine",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Taurus Demon",
+    "help": "Asylum Demon and Taurus Demon battles",
+    "game": "Dark Souls",
+    "unofficial": "Taurus Demon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Bell Gargoyle",
+    "help": "Bell Gargoyles battle",
+    "game": "Dark Souls",
+    "unofficial": "Bell Gargoyles",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Gaping Dragon",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Gaping Dragon",
+    "tags": [
+      "Battle"
+    ]
 
-  //// Etrian Odyssey 2: Heroes of Lagaard
-  // https://vgmdb.net/album/6949
-  // Source to unofficial names: 
-  // - https://www.squareenixmusic.com/albums/s/sekaiju2.shtml
-  // - https://www.youtube.com/playlist?list=PL805D68694D0996A8
-  {
-    id: 25,
-    name: "Now Begin Your Adventure!",
-    help: "Opening",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Come On, Start the Adventure!",
-    tags: ["Event"]
-  },
-  {
-    id: 26,
-    name: "Cityscape: The Ones Engraved in Legends",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Town: Those Who Will Carve Their Name in Legends",
-    tags: ["City"]
-  },
-  {
-    id: 27,
-    name: "Labyrinth I: Ancient Forest",
-    help: "1st Stratum Dungeon 1F~5F",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Labyrinth I: Woodland Ruins",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 28,
-    name: "Battlefield: First Battle",
-    help: "Normal Battle: 1st Part",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: The First Campaign",
-    tags: ["Battle"]
-  },
-  {
-    id: 29,
-    name: "Cityscape: Land Spread Up North",
-    help: "Central City: Day",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Town: Vast Lands Spreading in the North",
-    tags: ["City"]
-  },
-  {
-    id: 30,
-    name: "Labyrinth II: Auburn Thicket",
-    help: "2nd Stratum Dungeon 6F~10F",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Labyrinth II: Ever-Scarlet Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 31,
-    name: "Scene: Blood and Darkness",
-    help: "Event: Fear",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Scene: Fresh Blood and Darkness",
-    tags: ["Event"]
-  },
-  {
-    id: 32,
-    name: "Battlefield: Gust of Death",
-    help: "FOE Battle",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: A Sudden Gust of Wind that Calls for Death",
-    tags: ["Battle"]
-  },
-  {
-    id: 33,
-    name: "Cityscape: The Wind Shall Summon Heroes",
-    help: "Central City: Night",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Town: The Wind Doesn't Draw Heroes",
-    tags: ["City"]
-  },
-  {
-    id: 34,
-    name: "Labyrinth III: Frozen Grounds",
-    help: "3rd Stratum Dungeon 11F~15F",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Labyrinth III: Woodland of Frozen Flowers",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 35,
-    name: "Battlefield: Guardian of the Doleful Glacier",
-    help: "Artelinde & Wilhelm Battle",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: Guardians of the Sorrowful Ice",
-    tags: ["Battle"]
-  },
-  {
-    id: 36,
-    name: "Battlefield: Scarlet Rain",
-    help: "Boss Battle",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: Scarlet Rain",
-    tags: ["Battle"]
-  },
+  },
+  {
+    "id": 30,
+    "name": "Pinwheel",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Pinwheel",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Chaos Witch Quelaag",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Chaos Witch Quelaag",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Daughters of Chaos",
+    "help": "Daughter of Chaos bonfire",
+    "game": "Dark Souls",
+    "unofficial": "Daughters of Chaos",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Iron Golem",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Iron Golem",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Ornstein & Smough",
+    "help": "Dragon Slayer Ornstein and Executioner Smough",
+    "game": "Dark Souls",
+    "unofficial": "Ornstein and Smough",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Gwynevere, Princess of Sunlight",
+    "help": "Gwynevere's chamber",
+    "game": "Dark Souls",
+    "unofficial": "Gwynevere, Princess of Sunlight",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Great Grey Wolf Sif",
+    "help": "Sif boss battle",
+    "game": "Dark Souls",
+    "unofficial": "Great Gray Wolf Sif",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Ceaseless Discharge",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Ceaseless Discharge",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Centipede Demon",
+    "help": "Centipede Demon battle",
+    "game": "Dark Souls",
+    "unofficial": "Centipede Demon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Four Kings",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Four Kings",
+    "tags": [
+      "Battle"
+    ]
+  },
   {
-    id: 37,
-    name: "Cityscape: The Beautifully Noble Land",
-    help: "Duke's Palace",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Town: Beautiful and Sublime Lands",
-    tags: ["City"]
-  },
-  {
-    id: 38,
-    name: "Labyrinth IV: Petal Bridge",
-    help: "4th Stratum Dungeon 16F~20F",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Labyrinth IV: Cherry Tree Bridge",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 39,
-    name: "Scene: Wings and Cherry Blossoms",
-    help: "Event: Winged Man",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Scene: Cherry Trees and Wings",
-    tags: ["Event"]
-  },
-  {
-    id: 40,
-    name: "Battlefield: Resonating Sounds of Battle",
-    help: "Normal Battle: 2nd Part",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: Inspecting the Resounding Weapons",
-    tags: ["Battle"]
-  },
-  {
-    id: 41,
-    name: "Labyrinth V: Heavenly Keep",
-    help: "5th Stratum Dungeon 21F~25F",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Labyrinth V: Heaven's Rock Seat",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 42,
-    name: "Scene: Viridian and Silver",
-    help: "Event: Truth",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Event: Azure and Silver",
-    tags: ["Event"]
-  },
-  {
-    id: 43,
-    name: "Battlefield: Final Battle",
-    help: "Last Boss Battle: Part 1",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: Last Battle",
-    tags: ["Battle"]
-  },
-  {
-    id: 44,
-    name: "Battlefield: Overlord of Heavens",
-    help: "Last Boss Battle: Part 2",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: Heaven's Governor",
-    tags: ["Battle"]
-  },
-  {
-    id: 45,
-    name: "Return of the Heroes",
-    help: "Ending 1",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "The Heroes Return",
-    tags: ["Event"]
-  },
-  {
-    id: 46,
-    name: "Labyrinth VI: Forbidden Wood",
-    help: "6th Stratum Dungeon 26F~30F",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Labyrinth VI: Forbidden Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 47,
-    name: "Battlefield: Shudder",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "Battlefield: Shiver",
-    tags: ["Battle"]
-  },
-  // Battlefield Scatter About [Same as EO1]
-  // 400 - The Adventure Has Ended for Your Group [Same as EO1]
-  {
-    id: 48,
-    name: "14: Until the Day You Rise Again",
-    help: "Game Over",
-    game: "Etrian Odyssey 2: Heroes of Lagaard",
-    unofficial: "14: Once Again Until the Day of the Challenge",
-    tags: ["Event"]
-  },
-
-  //// Etrian Odyssey 3: The Drowned City
-  // https://vgmdb.net/album/17639
-  // Source to unofficial names: 
-  // - https://www.youtube.com/playlist?list=PL52C40159A7DDB8FA
-  {
-    id: 49,
-    name: "The Curtain Rises on an Adventure",
-    help: "Opening",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "That's the Beginning of the Adventure",
-    tags: ["Event"]
-  },
-  {
-    id: 50,
-    name: "Cityscape: Engrave Thy Name and Go Forth",
-    help: "Sea City Facility: Explorers Guild",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: Engrave Thy Name",
-    tags: ["City"]
-  },
-  {
-    id: 51,
-    name: "Labyrinth I: Waterfall Wood",
-    help: "1st Stratum Dungeon 1F~4F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Labyrinth I: Waterfall Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 52,
-    name: "Battlefield: The First Battle",
-    help: "Normal Battle: 1st Part 1F~8F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Battlefield: The First Campaign",
-    tags: ["Battle"]
-  },
-  {
-    id: 53,
-    name: "Cityscape: Between the Azure Sky and Sea",
-    help: "Sea City Facility: Armoroad Plaza (Day)",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: Between the Azure Skies and Seas",
-    tags: ["City"]
-  },
-  {
-    id: 54,
-    name: "Labyrinth II: Undersea Grotto",
-    help: "2nd Stratum Dungeon 5F~8F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Labyrinth II: Water Woods of the Submarine Ridge",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 55,
-    name: "Scene: Unknown Threat",
-    help: "Event: Tension",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Scene: Unknown Menace",
-    tags: ["Event"]
-  },
-  {
-    id: 56,
-    name: "Battlefield: Is this Blood Thine or the Enemy's?",
-    help: "FOE Battle",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Battlefield: Is That Blood Thine or the Enemy's?",
-    tags: ["Battle"]
-  },
-  {
-    id: 57,
-    name: "Cityscape: Sunlight on the Water",
-    help: "Sea City Facility: Inver Port",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: Sunlight on the Water",
-    tags: ["City"]
-  },
-  {
-    id: 58,
-    name: "Seascape: The Great Voyage",
-    help: "Sailing",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Seascape: Great Voyage",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 59,
-    name: "Tumult: Crest of a Violent Wave",
-    help: "Great Voyage Quest Boss Battle",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Disturbances: The End of the Raging Waves",
-    tags: ["Battle"]
-  },
-  {
-    id: 60,
-    name: "Cityscape: The Dusk Clad Ocean City",
-    help: "Sea City Facility: Armoroad Plaza (Night)",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: The Port City Bathed in Twilight",
-    tags: ["City"]
-  },
-  {
-    id: 61,
-    name: "Labyrinth III: Molten Caves",
-    help: "3rd Stratum Dungeon 9F~12F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Labyrinth III: Cavern of Splendor",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 62,
-    name: "Tumult: Raise Thy Sword in Pride",
-    help: "Boss Battle",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Disturbances: Hoist the Sword with Pride in the Heart",
-    tags: ["Battle"]
-  },
-  {
-    id: 63,
-    name: "Cityscape: The Deep Blue Ocean City",
-    help: "Deep City Facility: Deep City Plaza (Day)",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: The City on the Deep Blue Sea",
-    tags: ["City"]
-  },
-  {
-    id: 64,
-    name: "Labyrinth IV: Abyssal Shrine",
-    help: "4th Stratum Dungeon 16F~20F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Labyrinth IV: The Blue Sea Temple of Ritual",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 65,
-    name: "Cityscape: The Overwatching Tree",
-    help: "Deep City Facility: Deep City Plaza (Night)",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: The Ancient Capital Enveloped by the Great Tree",
-    tags: ["City"]
-  },
-  {
-    id: 66,
-    name: "Battlefield: Those Who Fall",
-    help: "Normal Battle: 2nd Part 9F~25F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Battlefield: Those That Slay and Fall",
-    tags: ["Battle"]
-  },
-  {
-    id: 67,
-    name: "Cityscape: One Hundred Years",
-    help: "Sea City Establishment: Senatus",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: The Centennial",
-    tags: ["City"]
-  },
-  {
-    id: 68,
-    name: "Labyrinth V: Porcelain Forest",
-    help: "5th Stratum Dungeon 17F~20F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Labyrinth V: Chalky Woods",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 69,
-    name: "Tumult: To Fall Is Fair",
-    help: "Secret Boss Battle",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Disturbances: Scatter About",
-    tags: ["Battle"]
-  },
-  {
-    id: 70,
-    name: "Scene: Cold Justice",
-    help: "Event: Truth",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Scene: Cold Justice",
-    tags: ["Event"]
-  },
-  {
-    id: 71,
-    name: "Tumult: Each Their Own Justice",
-    help: "Last Boss Battle",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Disturbances: Their Own Brand of Justice",
-    tags: ["Battle"]
-  },
-  {
-    id: 72,
-    name: "Cityscape: The King Lost in Time",
-    help: "Deep City Facility: Celestial Palace",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Town: The King Forgotten by Time",
-    tags: ["City"]
-  },
-  {
-    id: 73,
-    name: "Labyrinth VI: Cyclopean Haunt",
-    help: "6th Stratum Dungeon 21F~25F",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Labyrinth VI: The Vengeful God in the Dark Ocean Abyss",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 74,
-    name: "Tumult: Call That Dreadful Name",
-    help: "Lowest Last Boss Battle",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Disturbances: Calling That Detestable Name",
-    tags: ["Battle"]
-  },
-  {
-    id: 75,
-    name: "The End of Your Adventure",
-    help: "Ending",
-    game: "Etrian Odyssey 3: The Drowned City",
-    unofficial: "Your Adventure Has Ended",
-    tags: ["Event"]
-  },
-  // Same music as 14: Until the Day You Rise Again [Game Over] - Etrian Odyssey 2: Heroes of Lagaard
-  // {
-  //   id: 76,
-  //   official: "Until the Next Adventure [Game Over] - Etrian Odyssey 3: The Drowned City",
-  //   unofficial: "Until the Journey Begins Anew [Game Over] - Etrian Odyssey 3: The Drowned City",
-  //   tags: ["Event"],
-  // },
-
-  //// Etrian Odyssey 4: Legends of the Titan
-  // https://vgmdb.net/album/33201
-  // Source to unofficial names: 
-  // - https://www.youtube.com/playlist?list=PL40BC111AA2B81B61
-  {
-    id: 76,
-    name: "Adventures Across the Sky",
-    help: "Title Screen",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "On an Adventure Gliding Through the Skies",
-    tags: ["Event"]
-  },
-  {
-    id: 77,
-    name: "Cityscape: Engraved Are Names That Echo to the Morrow",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Town: Engraved Are the Names That Will Resound Tomorrow",
-    tags: ["City"]
-  },
-  {
-    id: 78,
-    name: "Landscape I: Windy Plains",
-    help: "1st Stratum Skies",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Area I: Windy Plains",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 79,
-    name: "Labyrinth I: Lush Woodlands",
-    help: "1st Stratum Dungeon",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Labyrinth I: Cerulean Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 80,
-    name: "Battlefield: Gale Force",
-    help: "Normal Battle: 1st Part",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Battlefield: Storm",
-    tags: ["Battle"]
-  },
-  {
-    id: 81,
-    name: "Tumult: Crimson Blaze, Dancing Blades",
-    help: "Boss Battle",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "War: The Burning Crimson Sword Dances",
-    tags: ["Battle"]
-  },
-  {
-    id: 82,
-    name: "Cityscape: The City Embraced by a Teal Sky",
-    help: "Town Plaza (Day)/Inn/Trading Post",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Town: A Town Embraced by the Azure Sky",
-    tags: ["City"]
-  },
-  {
-    id: 275,
-    name: "Cityscape: Margherita's Afternoon",
-    help: "Mark Grand Court",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Town: Margarita's Afternoon",
-    tags: ["City"]
-  },
-  {
-    id: 83,
-    name: "Landscape II: Scarlet Pillars",
-    help: "2nd Stratum Skies",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Area II: The Red Stone Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 84,
-    name: "Labyrinth II: Misty Ravine",
-    help: "2nd Stratum Dungeon",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Labyrinth II: Misty Ravine",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 85,
-    name: "Scene: Unexpected Meeting",
-    help: "Foreigner Theme",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Scene: A Chance Meeting",
-    tags: ["Event"]
-  },
-  {
-    id: 86,
-    name: "Landscape III: Sacred Mountains",
-    help: "3rd Stratum Skies",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Area III: Sacred Mountain of Silver Wind",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 87,
-    name: "Labyrinth III: Golden Lair",
-    help: "3rd Stratum Dungeon",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Labyrinth III: Grotto of the Adamantine Beast",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 276,
-    name: "Scene: Approaching Disaster",
-    help: "Event: Tension/Fear",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Scene: Imminent Calamity",
-    tags: ["Event"]
-  },
-  {
-    id: 88,
-    name: "Battlefield: Brush with Death",
-    help: "Labyrinth FOE Battle",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Battlefield: The Fall of the Final Enemy",
-    tags: ["Battle"]
-  },
-  {
-    id: 89,
-    name: "Cityscape: Lukewarm Peace in the Shade",
-    help: "Town Plaza (Night)/Bar",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Town: The Bliss of the Twilight",
-    tags: ["City"]
-  },
-  {
-    id: 90,
-    name: "Landscape IV: Cloudy Stronghold",
-    help: "4th Stratum Skies",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Area IV: The Land Beyond the Clouds",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 91,
-    name: "Labyrinth IV: Echoing Library",
-    help: "4th Stratum Dungeon",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Labyrinth IV: Library of Puppets",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 92,
-    name: "Battlefield: One's Faith in the Staff",
-    help: "Normal Battle: 2nd Part",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Battlefield: Faith Is My Pillar",
-    tags: ["Battle"]
-  },
-  {
-    id: 93,
-    name: "Maze IV: Ruins Littered with Memories",
-    help: "4th Stratum Sub Dungeons",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Minor Labyrinth IV: Ruins Touched by the Memories of the Ancient",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 94,
-    name: "Maze III: Cave Excited by a New Encounter",
-    help: "3rd Stratum Sub Dungeons",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Minor Labyrinth III: A Cave of Exciting New Encounters",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 95,
-    name: "Maze II: Forest Confounded by an Unknown Encounter",
-    help: "2nd Stratum Sub Dungeons",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Minor Labyrinth II: Lead Astray in the Lost Woods",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 96,
-    name: "Maze I: Path Worn by Explorers",
-    help: "1st Stratum Sub Dungeons",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Minor Labyrinth I: The Undiscovered Realm",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 97,
-    name: "Scene: Wind in the Silence",
-    help: "Event: Truth",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Scene: The Silent Wind Blows",
-    tags: ["Event"]
-  },
-  {
-    id: 98,
-    name: "Labyrinth V: Forgotten Capital",
-    help: "5th Stratum Dungeon",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Labyrinth V: City of Radiant Ruin",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 99,
-    name: "Tumult: Inheritor of the Legend",
-    help: "Last Boss Battle",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "War: The Legend's Successor",
-    tags: ["Battle"]
-  },
-  {
-    id: 100,
-    name: "The Ceaseless Melody",
-    help: "Ending (Staff Roll)",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "The Relentless Melody",
-    tags: ["Event"]
-  },
-  {
-    id: 101,
-    name: "Scene: The Ancient Pact",
-    help: "Foreigner Theme B",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Scene: The Ancient Oath",
-    tags: ["Event"]
-  },
-  {
-    id: 102,
-    name: "Labyrinth VI: Hall of Darkness",
-    help: "6th Stratum Dungeon",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Labyrinth VI: Den of the Dark Realm",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 103,
-    name: "Battlefield: Eyes Wide Open",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Battlefield: With Eyes Blazing",
-    tags: ["Battle"]
-  },
-  {
-    id: 104,
-    name: "Tumult: Beyond the Scorching Heat",
-    help: "Skies FOE/Hunting Quest/Event Boss",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "War: The End of Raging Winds",
-    tags: ["Battle"]
-  },
-  {
-    id: 105,
-    name: "Tumult: To Fall Is Fair",
-    help: "Dragons Boss Battle",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "War: Scatter About",
-    tags: ["Battle"]
-  },
-  {
-    id: 106,
-    name: "The End of Your Adventure",
-    help: "Ending 2",
-    game: "Etrian Odyssey 4: Legends of the Titan",
-    unofficial: "Your Adventure Has Ended",
-    tags: ["Event"]
-  },
-
-  //// Etrian Odyssey Untold: The Millennium Girl
-  // https://vgmdb.net/album/39537
-  {
-    id: 107,
-    name: "The Tale Unfolds",
-    help: "Opening",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Spinning the Tale",
-    tags: ["Event"]
-  },
-  {
-    id: 108,
-    name: "Cityscape: Thy Name Has Been Etched in the Hundredth Volume!",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Town: That Name Was Engraved Into the 100th Volume!",
-    tags: ["City"]
-  },
-  {
-    id: 109,
-    name: "Labyrinth I: Emerald Grove",
-    help: "1st Stratum Dungeon 1F~5F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth I: The Green Green Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 110,
-    name: "Strife: First Strike",
-    help: "Normal Battle: 1st Part",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battle: Initial Strike",
-    tags: ["Battle"]
-  },
-  {
-    id: 111,
-    name: "Labyrinth II: Primitive Jungle",
-    help: "2nd Stratum Dungeon 6F~10F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth II: The Vast Primeval Hidden Grove",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 112,
-    name: "Cityscape: Roadside Trees Outside the Window",
-    help: "Etria Plaza (Day 1)",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Town: The Roadside Trees Outside the Window",
-    tags: ["City"]
-  },
-  {
-    id: 113,
-    name: "Battlefield: A Storm Ahead",
-    help: "FOE Battle",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield: A Sudden Gust of Wind Before Your Eyes",
-    tags: ["Battle"]
-  },
-  {
-    id: 114,
-    name: "Cityscape: Lounge with Talks of Tomorrow",
-    help: "Etria Plaza (Night)",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Town: The Lounge Where We Speak of Tomorrow",
-    tags: ["City"]
-  },
-  {
-    id: 115,
-    name: "Labyrinth III: Azure Rainforest",
-    help: "3rd Stratum Dungeon 11F~15F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth III: The Thousand Year Old Blue Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 116,
-    name: "Scene: Red and Black",
-    help: "Event: Fear",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Scene: Red and Black",
-    tags: ["Event"]
-  },
-  {
-    id: 117,
-    name: "Battlefield: Drenched in Red",
-    help: "Boss Battle",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield: Dyed in Blood",
-    tags: ["Battle"]
-  },
-  {
-    id: 118,
-    name: "Cityscape: Feast with Reverence",
-    help: "Radha Hall",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Town: Festival of Worship",
-    tags: ["City"]
-  },
-  {
-    id: 119,
-    name: "Labyrinth IV: Sandy Barrens",
-    help: "4th Stratum Dungeon 16F~20F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth IV: The Withered Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 120,
-    name: "Strife: Kill or be Killed",
-    help: "Normal Battle: 2nd Part",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battle: Destruction Begets Decay",
-    tags: ["Battle"]
-  },
-  {
-    id: 121,
-    name: "Labyrinth V: Lost Shinjuku",
-    help: "5th Stratum Dungeon 21F~25F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth V: The Capital of Shinjuku",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 122,
-    name: "Battlefield: The Two Towers",
-    help: "Ren & Tlachtga Battle",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield: Rising Again",
-    tags: ["Battle"]
-  },
-  {
-    id: 123,
-    name: "Scene: Blue and White",
-    help: "Event: Truth",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Scene: Blue and White",
-    tags: ["Event"]
-  },
-  {
-    id: 124,
-    name: "Battlefield: The Throne of Heaven and Earth",
-    help: "Last Boss Battle",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield: Throne of Creation",
-    tags: ["Battle"]
-  },
-  {
-    id: 125,
-    name: "Heroes are Born, And the Story Continues",
-    help: "Ending 1",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "The Story of the Hero's Birth Continues",
-    tags: ["Event"]
-  },
-  {
-    id: 126,
-    name: "Cityscape: The Bird Atop the Gable",
-    help: "Etria Plaza (Day 2)",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Town: Bird-Shaped Vane on the Roof",
-    tags: ["City"]
-  },
-  {
-    id: 127,
-    name: "Labyrinth VI: Claret Hollows",
-    help: "6th Stratum Dungeon 26F~30F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth VI: The Cavern of True Red",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 128,
-    name: "Strife: Rapture",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battle: Ecstasy",
-    tags: ["Battle"]
-  },
-  {
-    id: 129,
-    name: "Battlefield: To Fall Is Fair",
-    help: "Secret Boss Battle",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield: Scatter About",
-    tags: ["Battle"]
-  },
-  {
-    id: 130,
-    name: "400: Your Adventures End",
-    help: "Ending 2",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "400: Your Adventure Has Ended",
-    tags: ["Event"]
-  },
-  {
-    id: 131,
-    name: "the beginning of the end",
-    help: "Town Opening Animation",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "the beginning of the end",
-    tags: ["Event"]
-  },
-  {
-    id: 132,
-    name: "Cityscape: Prep for Tomorrow",
-    help: "Guild House",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Town: Preparing For Tomorrow",
-    tags: ["City"]
-  },
-  {
-    id: 133,
-    name: "Labyrinth: Gladsheim",
-    help: "New Dungeon: Gladsheim 1F~4F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth: Gladsheim",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 134,
-    name: "Battlefield: Trigger of Conflict",
-    help: "Normal Battle: Gladsheim",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield: Furnace of War",
-    tags: ["Battle"]
-  },
-  {
-    id: 135,
-    name: "Reminiscence: A Millennium of Solitude",
-    help: "Event: Thoughts",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Recollection: A Thousand Years of Solitude",
-    tags: ["Event"]
-  },
-  {
-    id: 136,
-    name: "Tumult: A Clash of Crimson",
-    help: "Boss Battle: Gladsheim",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "War: Crimson Weapons",
-    tags: ["Battle"]
-  },
-  {
-    id: 137,
-    name: "Melancholy: Each Their Own Memories",
-    help: "Event: Sadness",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Sorrow: Thinking of Each Other",
-    tags: ["Event"]
-  },
-  {
-    id: 138,
-    name: "Labyrinth: Gladsheim: The Pulse of Time",
-    help: "New Dungeon: Gladsheim 5F",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Labyrinth: Gladsheim: Pulse of Time",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 139,
-    name: "Final Battle: The Future of the World",
-    help: "Last Boss Battle: Gladsheim",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Decisive Battle: The End of the World",
-    tags: ["Battle"]
-  },
-  {
-    id: 140,
-    name: "The Battlefield That Never Sleeps",
-    help: "Lowest Last Boss Battle",
-    game: "Etrian Odyssey Untold: The Millennium Girl",
-    unofficial: "Battlefield's Awakening",
-    tags: ["Battle"]
-  },
-
-  //// Etrian Odyssey 2 Untold: The Fafnir Knight
-  // https://vgmdb.net/album/49255
-  {
-    id: 141,
-    name: "Now Begin Your Adventure!",
-    help: "Opening",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Come On, Start the Adventure!",
-    tags: ["Event"]
-  },
-  {
-    id: 142,
-    name: "Cityscape: The Ones Engraved in Legends",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Town: Those Who Will Carve Their Name in Legends",
-    tags: ["City"]
-  },
-  {
-    id: 143,
-    name: "Labyrinth I: Ancient Forest",
-    help: "1st Stratum Dungeon 1F~5F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth I: Woodland Ruins",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 144,
-    name: "Battlefield: The First Battle",
-    help: "Normal Battle: 1st Part",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: The First Campaign",
-    tags: ["Battle"]
-  },
-  {
-    id: 145,
-    name: "Cityscape: Land Spread Up North",
-    help: "Hi-Lagaard Plaza (Day)",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Town: Vast Lands Spreading in the North",
-    tags: ["City"]
-  },
-  {
-    id: 146,
-    name: "Labyrinth II: Auburn Thicket",
-    help: "2nd Stratum Dungeon 6F~10F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth II: Ever-Scarlet Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 147,
-    name: "Scene: Blood and Darkness",
-    help: "Event: Fear",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Scene: Fresh Blood and Darkness",
-    tags: ["Event"]
-  },
-  {
-    id: 148,
-    name: "Battlefield: Gust of Death",
-    help: "FOE Battle",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: A Sudden Gust of Wind that Calls for Death",
-    tags: ["Battle"]
-  },
-  {
-    id: 149,
-    name: "Cityscape: The Wind Shall Summon Heroes",
-    help: "Hi-Lagaard Plaza (Night)",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Town: The Wind Doesn't Draw Heroes",
-    tags: ["City"]
-  },
-  {
-    id: 150,
-    name: "Labyrinth III: Frozen Grounds",
-    help: "3rd Stratum Dungeon 11F~15F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth III: Woodland of Frozen Flowers",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 151,
-    name: "Battlefield: Guardian of the Doleful Glacier",
-    help: "Artelinde & Wilhelm Battle",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Guardians of the Sorrowful Ice",
-    tags: ["Battle"]
-  },
-  {
-    id: 152,
-    name: "Battlefield: Scarlet Rain",
-    help: "Boss Battle",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Scarlet Rain",
-    tags: ["Battle"]
-  },
-  {
-    id: 153,
-    name: "Cityscape: The Beautifully Noble Land",
-    help: "Lagaard Archduke Palace",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Town: Beautiful and Sublime Lands",
-    tags: ["City"]
-  },
-  {
-    id: 154,
-    name: "Labyrinth IV: Petal Bridge",
-    help: "4th Stratum Dungeon 16F~20F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth IV: Cherry Tree Bridge",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 155,
-    name: "Scene: Wings and Cherry Blossoms",
-    help: "Event: Winged Man",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Scene: Cherry Trees and Wings",
-    tags: ["Event"]
-  },
-  {
-    id: 156,
-    name: "Battlefield: Resonating Sounds of Battle",
-    help: "Normal Battle: 2nd Part",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Inspecting the Resounding Weapons",
-    tags: ["Battle"]
-  },
-  {
-    id: 157,
-    name: "Labyrinth V: Heavenly Keep",
-    help: "5th Stratum Dungeon 21F~25F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth V: Heaven's Rock Seat",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 158,
-    name: "Scene: Viridian and Silver",
-    help: "Event: Truth",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Event: Azure and Silver",
-    tags: ["Event"]
-  },
-  {
-    id: 159,
-    name: "Battlefield: The Final Battle",
-    help: "Last Boss Battle: Part 1",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Last Battle",
-    tags: ["Battle"]
-  },
-  {
-    id: 160,
-    name: "Battlefield: Overlord of Heavens",
-    help: "Last Boss Battle: Part 2",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Heaven's Governor",
-    tags: ["Battle"]
-  },
-  {
-    id: 161,
-    name: "Return of the Heroes",
-    help: "Ending 1",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "The Heroes Return",
-    tags: ["Event"]
-  },
-  {
-    id: 162,
-    name: "Labyrinth VI: Forbidden Wood",
-    help: "6th Stratum Dungeon 26F~30F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth VI: Forbidden Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 163,
-    name: "Battlefield: Shudder",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Shiver",
-    tags: ["Battle"]
-  },
-  {
-    id: 164,
-    name: "Battlefield: To Fall Is Fair",
-    help: "Secret Boss Battle",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Scatter About",
-    tags: ["Battle"]
-  },
-  {
-    id: 165,
-    name: "Reaching out for our future",
-    help: "Opening Theme Song",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Reaching out for our future",
-    tags: ["Event"]
-  },
-  {
-    id: 166,
-    name: "Cityscape: Peaceful Dining",
-    help: "Guild House",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Town: Peaceful Dining Table",
-    tags: ["City"]
-  },
-  {
-    id: 167,
-    name: "Labyrinth: Ginnungagap",
-    help: "New Dungeon: Ginnungagap 1F~4F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth: Ginnunga",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 168,
-    name: "Battlefield: Raise Thy Swords",
-    help: "Normal Battle: Ginnungagap",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Battlefield: Swords Swung",
-    tags: ["Battle"]
-  },
-  {
-    id: 169,
-    name: "Grief: The Ends of Emotion",
-    help: "Event: Protector",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Sorrow: End of Thinking",
-    tags: ["Event"]
-  },
-  {
-    id: 170,
-    name: "Tumult: Shadow of Death",
-    help: "Boss Battle: Ginnungagap",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "War: Shadows of Death over there",
-    tags: ["Battle"]
-  },
-  {
-    id: 171,
-    name: "Melancholy: Along with the Wind",
-    help: "Event: Sadness",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Sorrow: With the Wind",
-    tags: ["Event"]
-  },
-  {
-    id: 172,
-    name: "Labyrinth: The Deep Ends of Ginnungagap",
-    help: "New Dungeon: Ginnungagap 5F",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Labyrinth: Deep Ginnunga",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 173,
-    name: "Seize the Future",
-    help: "Event: Theme",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "The future to that hand",
-    tags: ["Event"]
-  },
-  {
-    id: 174,
-    name: "Tumult: Sounds of War Deep Below",
-    help: "Final Boss Battle: Ginnungagap",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "War: At the End of Labyrinth, Resound of Swords",
-    tags: ["Battle"]
-  },
-  {
-    id: 175,
-    name: "Desperate Battle: Risking Our Lives",
-    help: "Transformation BGM",
-    game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
-    unofficial: "Bloody Fight: Betting It All",
-    tags: ["Battle"]
-  },
-
-  //// Etrian Mystery Dungeon
-  // https://vgmdb.net/album/51160
-  {
-    id: 176,
-    name: "Beginning of a New Adventure",
-    help: "Title Screen",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Beginning of a New Adventure",
-    tags: ["Event"]
-  },
-  {
-    id: 177,
-    name: "Engrave Thy Name",
-    help: "Explorers Guild",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Engrave Your Name",
-    tags: ["City"]
-  },
-  {
-    id: 178,
-    name: "Thy Name Has Been Etched in the Hundredth Volume!",
-    help: "1st Labyrinth: Mysterious Labyrinth",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Town: That Name Was Engraved Into the 100th Volume!",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 179,
-    name: "Town of Aslarga",
-    help: "Town",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Town of Aslarga",
-    tags: ["City"]
-  },
-  {
-    id: 180,
-    name: "Auburn Thicket",
-    help: "2nd Labyrinth: Emerald Copse",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Ever-Scarlet Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 181,
-    name: "Waterfall Wood",
-    help: "3rd Labyrinth: Pristine Stream",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Waterfall Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 182,
-    name: "Memories of Days Foregone",
-    help: "Event: Painful Memories",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Memories of Days Past",
-    tags: ["Event"]
-  },
-  {
-    id: 183,
-    name: "Song of Nomads",
-    help: "Event: Mystery Solving",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Song of the Wandering",
-    tags: ["Event"]
-  },
-  {
-    id: 184,
-    name: "A Storm Ahead",
-    help: "4th Labyrinth: Haunted Woods",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "A Sudden Gust of Wind Before Your Eyes",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 185,
-    name: "Raise Thy Sword in Pride",
-    help: "Boss Battle: 1st Part",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Hoist the Sword and Pride in the Heart",
-    tags: ["Battle"]
-  },
-  {
-    id: 186,
-    name: "Waltz of the Red Lion",
-    help: "Labyrinth Shop",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Waltz of the Red Lion",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 187,
-    name: "Regain Thy Treasure, Fight for Thy Soul",
-    help: "Labyrinth Shop (Robbery)",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Recapture the Treasure, Contest the Soul",
-    tags: ["Battle"]
-  },
-  {
-    id: 188,
-    name: "Is This Blood Thine or the Enemy's?",
-    help: "DOE Battle",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Is That Blood Thine or the Enemy's?",
-    tags: ["Battle"]
-  },
-  {
-    id: 189,
-    name: "Drifting Suspicions",
-    help: "Event: Arising Anxiety",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Drifting Doubts",
-    tags: ["Event"]
-  },
-  {
-    id: 190,
-    name: "Sacred Mountains",
-    help: "5th Labyrinth: Crystalline Peak",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Sacred Mountain of Silver Wind",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 191,
-    name: "Darkness and Crimson",
-    help: "Event: Fear Leading to Despair",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "The Dark and the Crimson",
-    tags: ["Event"]
-  },
-  {
-    id: 192,
-    name: "Brush with Death",
-    help: "Monster House",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "The Fall of the Final Enemy",
-    tags: ["Battle"]
-  },
-  {
-    id: 193,
-    name: "Gust of Death",
-    help: "6th Labyrinth: Torrential Ravine",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "A Sudden Gust of Wind that Calls for Death",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 194,
-    name: "Amber and Yggdrasil",
-    help: "Event: Amber",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Amber and Yggdrasil",
-    tags: ["Event"]
-  },
-  {
-    id: 195,
-    name: "Beyond the Scorching Heat",
-    help: "7th Labyrinth: Muspelheim",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "The End of Raging Winds",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 196,
-    name: "Each Their Own Justice",
-    help: "Last Boss Battle",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Their Own Brand of Justice",
-    tags: ["Battle"]
-  },
-  {
-    id: 197,
-    name: "Your Adventures End",
-    help: "Ending 1",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Your Adventure Has Ended",
-    tags: ["Event"]
-  },
-  {
-    id: 198,
-    name: "Porcelain Forest",
-    help: "8th Labyrinth: Forest of Gates",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Chalky Woods (8th Labyrinth: Forest of Gates) - Etrian Mystery Dungeon",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 199,
-    name: "Forbidden Wood",
-    help: "9th Labyrinth: Equinox Garden",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Forbidden Forest",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 200,
-    name: "Petal Bridge",
-    help: "10th Labyrinth: Utopia",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Cherry Tree Bridge",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 201,
-    name: "One's Faith in the Staff",
-    help: "11th Labyrinth: Phantom Depths",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Faith Is My Pillar",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 202,
-    name: "Crimson Blaze, Dancing Blades",
-    help: "Dragon's Cave: Thunderous Cave/Glacial Cave/Burning Cave",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "The Burning Crimson Sword Dances",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 203,
-    name: "To Fall Is Fair",
-    help: "Boss Battle: 2nd Part",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Scatter About",
-    tags: ["Battle"]
-  },
-  {
-    id: 204,
-    name: "Shudder",
-    help: "12th Labyrinth: Champion's Hall",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Shiver",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 205,
-    name: "City Remains",
-    help: "Mysterious Forest",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "The Forgotten Capital",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 206,
-    name: "Call That Dreadful Name",
-    help: "Lowest Last Boss Battle",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Calling That Detestable Name",
-    tags: ["Battle"]
-  },
-  {
-    id: 207,
-    name: "The End of Your Adventure",
-    help: "Ending 2",
-    game: "Etrian Mystery Dungeon",
-    unofficial: "Your Adventure Has Ended",
-    tags: ["Event"]
-  },
-
-  //// Etrian Odyssey 5: Beyond the Myth
-  // https://vgmdb.net/album/60288
-  {
-    id: 208,
-    name: "The Voice That Invites You to Adventure",
-    help: "Opening",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "The Voice That Calls To Adventure",
-    tags: ["Event"]
-  },
-  {
-    id: 209,
-    name: "Ones Who Carry on the Legend",
-    help: "Title Screen",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "The Hand that Spins the Legend",
-    tags: ["Event"]
-  },
-  {
-    id: 210,
-    name: "Cityscape: Names That will be Spoken of for Generations",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Town: Remembering the Names Passed Down",
-    tags: ["City"]
-  },
-  {
-    id: 211,
-    name: "Labyrinth I: Tutelary Forest",
-    help: "1st Stratum Dungeon 1F~5F",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Labyrinth I: Guardian Spirit's Woodland",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 212,
-    name: "Battlefield: First Move",
-    help: "Normal Battle: 1st Part",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Battlefield: Activation",
-    tags: ["Battle"]
-  },
-  {
-    id: 213,
-    name: "Labyrinth II: Jagged Reach",
-    help: "2nd Stratum Dungeon 6F~10F",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Labyrinth II: Shrine Road of Monoliths",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 214,
-    name: "Cityscape: The Sun Rises for Ones Who Smile",
-    help: "Town Plaza (Day)/Inn",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Town: Source of the Morning Glow's Smiling Face",
-    tags: ["City"]
-  },
-  {
-    id: 215,
-    name: "Battlefield: A Crucial Moment",
-    help: "FOE Battle",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Battlefield: Critical Situation",
-    tags: ["Battle"]
-  },
-  {
-    id: 216,
-    name: "Cityscape: End of the Twin's Banquet",
-    help: "Town Plaza (Night)/Shop/Bar",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Town: Waning Twins' Party",
-    tags: ["City"]
-  },
-  {
-    id: 217,
-    name: "Labyrinth III: Fetid Necropolis",
-    help: "3rd Stratum Dungeon 11F~15F",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Labyrinth III: Graveyard of Darkness",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 218,
-    name: "Scene: Cold Justice",
-    help: "Event: Truth",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Scene: Cold Justice",
-    tags: ["Event"]
-  },
-  {
-    id: 219,
-    name: "Battlefield: Roaring Sky, Shattering Land",
-    help: "Boss Battle",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Unrest: Empty Ringing, The Earth Splits",
-    tags: ["Battle"]
-  },
-  {
-    id: 220,
-    name: "Cityscape: Where the Light Shines",
-    help: "Council Hall",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Town: The Light That Once Shone",
-    tags: ["City"]
-  },
-  {
-    id: 221,
-    name: "Labyrinth IV: Lucent Hollows",
-    help: "4th Stratum Dungeon 16F~20F",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Labyrinth IV: Rainbow Druse",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 222,
-    name: "Battlefield: Grasp the Future Beyond a Deadly Battle",
-    help: "Normal Battle: 2nd Part",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Battlefield: Life or Death Struggle to Seize the Future",
-    tags: ["Battle"]
-  },
-  {
-    id: 223,
-    name: "Scene: Unknown Threat",
-    help: "Event: Tension",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Scene: Unknown Menace",
-    tags: ["Event"]
-  },
-  {
-    id: 224,
-    name: "Labyrinth V: Untamed Garden",
-    help: "5th Stratum Dungeon 21F~25F",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Labyrinth V: Primeval Forest Ring",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 225,
-    name: "Battlefield: Challenge of the Stars",
-    help: "Last Boss Battle",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Unrest: Ordeal of Stars",
-    tags: ["Battle"]
-  },
-  {
-    id: 226,
-    name: "Alongside Proof of Attainment",
-    help: "Ending 1",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Triumph Together Under Our Banner",
-    tags: ["Event"]
-  },
-  {
-    id: 227,
-    name: "Labyrinth VI: Empyreal Bridge",
-    help: "6th Stratum Dungeon 26F~30F",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Labyrinth VI: Redshift Corridor",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 228,
-    name: "Battlefield: Flashing Blades",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Battlefield: Shining Dagger, Shadow Blade",
-    tags: ["Battle"]
-  },
-  {
-    id: 229,
-    name: "Battlefield: Roaming Ruler",
-    help: "Lowest Last Boss Battle",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Unrest: Lord of the Beyond",
-    tags: ["Battle"]
-  },
-  {
-    id: 230,
-    name: "Tumult: Crest of a Violent Wave (Arranged Ver.)",
-    help: "Secret Boss Battle",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "Unrest: End of the Raging Waves (Arranged Ver.)",
-    tags: ["Battle"]
-  },
-  {
-    id: 231,
-    name: "Beyond the Myth",
-    help: "Ending 2",
-    game: "Etrian Odyssey 5: Beyond the Myth",
-    unofficial: "End of the Long Myth",
-    tags: ["Event"]
-  },
-
-  //// Etrian Mystery Dungeon 2
-  // https://vgmdb.net/album/69916
-  {
-    id: 232,
-    name: "Those Who Heed the Call",
-    help: "Opening",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Those Who Heed the Call",
-    tags: ["Event"]
-  },
-  {
-    id: 233,
-    name: "The Curtain Rises on a Legend",
-    help: "Title Screen",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Curtain Rises on a Legend",
-    tags: ["Event"]
-  },
-  {
-    id: 234,
-    name: "Lakeside Town Oberfay",
-    help: "Town",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Lakeside Town Oberfay",
-    tags: ["City"]
-  },
-  {
-    id: 235,
-    name: "Halcyon Days",
-    help: "Boss Defeated",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Halcyon Days",
-    tags: ["Event"]
-  },
-  {
-    id: 236,
-    name: "Hot Spring Inn, Sunlit Forest",
-    help: "Inn",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Hot Spring Inn, Sunlit Forest",
-    tags: ["City"]
-  },
-  {
-    id: 237,
-    name: "Jungle Ruins",
-    help: "1st Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Jungle Ruins",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 238,
-    name: "Emerald Grove",
-    help: "2nd Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Green Green Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 239,
-    name: "Molten Caves",
-    help: "3rd Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Cavern of Splendor",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 240,
-    name: "Azure Rainforest",
-    help: "4th Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Thousand Year Old Blue Woodlands",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 241,
-    name: "Abyssal Shrine",
-    help: "5th Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Blue Sea Temple of Ritual",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 242,
-    name: "Frozen Grounds",
-    help: "6th Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Woodland of Frozen Flowers",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 243,
-    name: "Claret Hollows",
-    help: "7th Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Cavern of True Red",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 244,
-    name: "Misty Ravine",
-    help: "8th Labyrinth",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Misty Ravine",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 245,
-    name: "Ancient Circuitry",
-    help: "9th Labyrinth: 1st Part",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Ancient Circuitry",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 246,
-    name: "Creeping Decay",
-    help: "9th Labyrinth: 2nd Part",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Creeping Decay",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 247,
-    name: "Infinite Foes",
-    help: "Boss Battle",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Infinite Foes",
-    tags: ["Battle"]
-  },
-  {
-    id: 248,
-    name: "Illusory Showdown",
-    help: "Nadhica Boss Battle",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Illusory Showdown",
-    tags: ["Battle"]
-  },
-  {
-    id: 249,
-    name: "The Gods Afflicted",
-    help: "Last Boss Battle",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Gods Afflicted",
-    tags: ["Battle"]
-  },
-  {
-    id: 250,
-    name: "Bloodstained Sword",
-    help: "Lowest Last Boss Battle",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "Bloodstained Sword",
-    tags: ["Battle"]
-  },
-  {
-    id: 251,
-    name: "The Curtain Falls on the Adventure",
-    help: "Ending",
-    game: "Etrian Mystery Dungeon 2",
-    unofficial: "The Curtain Falls on the Adventure",
-    tags: ["Event"]
-  },
-
-  //// Etrian Odyssey Nexus
-  // https://vgmdb.net/album/85264
-  {
-    id: 252,
-    name: "To the Stage of a New Adventure",
-    help: "Opening",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "To the Stage of a New Adventure",
-    tags: ["Event"]
-  },
-  {
-    id: 253,
-    name: "Intersecting Journeys",
-    help: "Title Screen",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Intersecting Journeys",
-    tags: ["Event"]
-  },
-  {
-    id: 254,
-    name: "Cityscape: Etch Thy Name among the Stars",
-    help: "Explorers Guild",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Town: Etch Thy Name among the Stars",
-    tags: ["City"]
-  },
-  {
-    id: 255,
-    name: "Cityscape: Cradle of the Lone Isle",
-    help: "Town Plaza (Day)/Inn",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Town: Cradle of the Lone Isle",
-    tags: ["City"]
-  },
-  {
-    id: 256,
-    name: "Islescape: Undiscovered Continent",
-    help: "World Map",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Islescape: Undiscovered Continent",
-    tags: ["City"]
-  },
-  {
-    id: 257,
-    name: "Cityscape: Seek the Hidden Treasure",
-    help: "Exploration HQ",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Town: Seek the Hidden Treasure",
-    tags: ["City"]
-  },
-  {
-    id: 258,
-    name: "Labyrinth: World Shrine",
-    help: "Dungeon: World Shrine",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Labyrinth: World Shrine",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 259,
-    name: "Battlefield: Elation",
-    help: "Normal Battle (1st Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Battlefield: Elation",
-    tags: ["Battle"]
-  },
-  {
-    id: 260,
-    name: "Battlefield: The Foolhardy are Bathed in Blood",
-    help: "FOE Battle (1st Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Battlefield: The Foolhardy are Bathed in Blood",
-    tags: ["Battle"]
-  },
-  {
-    id: 261,
-    name: "Tumult: The Slaughtered",
-    help: "Boss Battle (1st Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Tumult: The Slaughtered",
-    tags: ["Battle"]
-  },
-  {
-    id: 262,
-    name: "Labyrinth: Yggdrasil Labyrinth",
-    help: "Dungeon: Yggdrasil Labyrinth",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Labyrinth: Yggdrasil Labyrinth",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 263,
-    name: "Battlefield: Death's Crossroad",
-    help: "Normal Battle (9th Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Battlefield: Death's Crossroad",
-    tags: ["Battle"]
-  },
-  {
-    id: 264,
-    name: "Battlefield: Dye the Mad with Blood",
-    help: "FOE Battle (6th Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Battlefield: Dye the Mad with Blood",
-    tags: ["Battle"]
-  },
-  {
-    id: 265,
-    name: "Tumult: Twilight of All Life",
-    help: "Last Boss Battle",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Tumult: Twilight of All Life",
-    tags: ["Battle"]
-  },
-  {
-    id: 266,
-    name: "Labyrinth: Abyssal Shrine",
-    help: "Dungeon: Abyssal Shrine",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Labyrinth: The Blue Sea Temple of Ritual",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 267,
-    name: "Cityscape: The Dusk-clad Ocean City (Etrian Odyssey Nexus Ver.)",
-    help: "Town Plaza (Night)/Shop/Bar",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Town: The Dusk-clad Ocean City (Etrian Odyssey Nexus Ver.)",
-    tags: ["City"]
-  },
-  {
-    id: 268,
-    name: "Labyrinth I: Waterfall Wood (Etrian Odyssey Nexus Ver.)",
-    help: "Dungeon: Waterfall Wood",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Labyrinth I: Waterfall Woodlands (Etrian Odyssey Nexus Ver.)",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 269,
-    name: "Battlefield: The First Battle (Etrian Odyssey Nexus Ver.)",
-    help: "Normal Battle (4th Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Battlefield: The First Campaign (Etrian Odyssey Nexus Ver.)",
-    tags: ["Battle"]
-  },
-  {
-    id: 270,
-    name: "Battlefield: Is this Blood Thine or the Enemy's? (Etrian Odyssey Nexus Ver.)",
-    help: "FOE Battle (4th Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Battlefield: Is That Blood Thine or the Enemy's? (Etrian Odyssey Nexus Ver.)",
-    tags: ["Battle"]
-  },
-  {
-    id: 271,
-    name: "Tumult: Raise Thy Sword in Pride (Etrian Odyssey Nexus Ver.)",
-    help: "Boss Battle (4st Part)",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Disturbances: Hoist the Sword with Pride in the Heart (Etrian Odyssey Nexus Ver.)",
-    tags: ["Battle"]
-  },
-  {
-    id: 272,
-    name: "Labyrinth II: Undersea Grotto (Etrian Odyssey Nexus Ver.)",
-    help: "Dungeon: Undersea Grotto",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Labyrinth II: Water Woods of the Submarine Ridge (Etrian Odyssey Nexus Ver.)",
-    tags: ["Dungeon"]
-  },
-  {
-    id: 273,
-    name: "Tumult: Call that Dreadful Name (Etrian Odyssey Nexus Ver.)",
-    help: "Lowest Last Boss Battle",
-    game: "Etrian Odyssey Nexus",
-    unofficial: "Disturbances: Calling That Detestable Name (Etrian Odyssey Nexus Ver.)",
-    tags: ["Battle"]
-  },
-
-  //// Etrian Odyssey Origins Collection
-  // https://vgmdb.net/album/130629
-  {
-    id: 274,
-    name: "Battlefield: Perish Like the Dew",
-    help: "Normal Battle: Last Stratum",
-    game: "Etrian Odyssey Origins Collection : Etrian Odyssey 3",
-    unofficial: "Battlefield: Perish Like the Dew",
-    tags: ["Battle"]
+    "id": 40,
+    "name": "Seath the Scaleless",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Seath the Scaleless",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Gravelord Nito",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Gravelord Nito",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Bed of Chaos",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Bed of Chaos",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "The Ancient Dragon",
+    "help": "Stone Dragon in Ash Lake",
+    "game": "Dark Souls",
+    "unofficial": "Ash Lake",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Crossbreed Priscilla",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls",
+    "unofficial": "Crossbreed Priscilla",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Dark Sun Gwyndolin",
+    "help": "Gwyndolin and Moonlight Butterfly battles",
+    "game": "Dark Souls",
+    "unofficial": "Dark Sun Gwyndolin",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Gwyn, Lord of Cinder",
+    "help": "Final boss battle",
+    "game": "Dark Souls",
+    "unofficial": "Gwyn",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Nameless Song",
+    "help": "Ending credits",
+    "game": "Dark Souls",
+    "unofficial": "Nameless Song",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Sanctuary Guardian",
+    "help": "DLC boss battle",
+    "game": "Dark Souls",
+    "unofficial": "Sanctuary Guardian",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Knight Artorias",
+    "help": "DLC boss battle",
+    "game": "Dark Souls",
+    "unofficial": "Artorias the Abysswalker",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Battle of Stoicism",
+    "help": "DLC arena music",
+    "game": "Dark Souls",
+    "unofficial": "Battle of Stoicism",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Manus, Father of the Abyss",
+    "help": "DLC boss battle",
+    "game": "Dark Souls",
+    "unofficial": "Manus, Father of the Abyss",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Kalameet",
+    "help": "DLC boss battle",
+    "game": "Dark Souls",
+    "unofficial": "Black Dragon Kalameet",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "DARK SOULS",
+    "help": "Bonus soundtrack track",
+    "game": "Dark Souls",
+    "unofficial": "DARK SOULS",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Overture",
+    "help": "Bonus soundtrack track",
+    "game": "Dark Souls",
+    "unofficial": "Overture",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "A Moment's Peace",
+    "help": "Character creation",
+    "game": "Dark Souls",
+    "unofficial": "A Moment's Peace",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Departure",
+    "help": "Opening cinematic",
+    "game": "Dark Souls II",
+    "unofficial": "Departure",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Fire Keepers",
+    "help": "Things Betwixt character creation",
+    "game": "Dark Souls II",
+    "unofficial": "Fire Keepers",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Majula",
+    "help": "Majula hub",
+    "game": "Dark Souls II",
+    "unofficial": "Majula",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "The Last Giant",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "The Last Giant",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "The Pursuer",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "The Pursuer",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Old Dragonslayer",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Old Dragonslayer",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Dragonrider",
+    "help": "Dragonrider boss battles",
+    "game": "Dark Souls II",
+    "unofficial": "Dragonrider",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Sparring",
+    "help": "Arena music",
+    "game": "Dark Souls II",
+    "unofficial": "Sparring",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Flexile Sentry",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Flexile Sentry",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Ruin Sentinel",
+    "help": "Ruin Sentinels battle",
+    "game": "Dark Souls II",
+    "unofficial": "Ruin Sentinels",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Belfry Gargoyle",
+    "help": "Belfry Gargoyles battle",
+    "game": "Dark Souls II",
+    "unofficial": "Belfry Gargoyles",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "The Lost Sinner",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "The Lost Sinner",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Executioner's Chariot",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Executioner's Chariot",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Duel",
+    "help": "Arena music",
+    "game": "Dark Souls II",
+    "unofficial": "Duel",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Skeleton Lord",
+    "help": "Skeleton Lords battle",
+    "game": "Dark Souls II",
+    "unofficial": "Skeleton Lords",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Covetous Demon",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Covetous Demon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Mytha, the Baneful Queen",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Mytha, the Baneful Queen",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Old Iron King",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Old Iron King",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Scorpioness Najka",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Scorpioness Najka",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Royal Rat Authority",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Royal Rat Authority",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "The Duke's Dear Freja",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "The Duke's Dear Freja",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Royal Rat Vanguard",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Royal Rat Vanguard",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "The Rotten",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "The Rotten",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Queen of Drangleic",
+    "help": "Nashandra in Drangleic Castle",
+    "game": "Dark Souls II",
+    "unofficial": "Queen of Drangleic",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Looking Glass Knight",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Looking Glass Knight",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Darklurker",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Darklurker",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Milfanito",
+    "help": "Shrine of Amana singing",
+    "game": "Dark Souls II",
+    "unofficial": "Milfanito",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Demon of Song",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Demon of Song",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Velstadt, the Royal Aegis",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Velstadt, the Royal Aegis",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "King Vendrick",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "King Vendrick",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Throne Defender, Throne Watcher",
+    "help": "Throne Watcher and Throne Defender battle",
+    "game": "Dark Souls II",
+    "unofficial": "Throne Watcher and Throne Defender",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Guardian Dragon",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Guardian Dragon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Ancient Dragon",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Ancient Dragon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Nashandra",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls II",
+    "unofficial": "Nashandra",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Longing",
+    "help": "Ending credits",
+    "game": "Dark Souls II",
+    "unofficial": "Longing",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Elana, the Squalid Queen",
+    "help": "Crown of the Sunken King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Elana, the Squalid Queen",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Sinh, the Slumbering Dragon",
+    "help": "Crown of the Sunken King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Sinh, the Slumbering Dragon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Worshippers of the Dead",
+    "help": "Crown of the Sunken King gank squad boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Graverobber, Varg and Cerah",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Fume Knight",
+    "help": "Crown of the Old Iron King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Fume Knight",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Sir Alonne",
+    "help": "Crown of the Old Iron King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Sir Alonne",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Aava, the King's Pet",
+    "help": "Crown of the Ivory King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Aava, the King's Pet",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Burnt Ivory King",
+    "help": "Crown of the Ivory King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Burnt Ivory King",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Zallen and Lud",
+    "help": "Crown of the Ivory King boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Lud and Zallen",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Aldia, Scholar of the First Sin",
+    "help": "Scholar of the First Sin boss battle",
+    "game": "Dark Souls II",
+    "unofficial": "Aldia, Scholar of the First Sin",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Nowhere",
+    "help": "Bonus soundtrack track",
+    "game": "Dark Souls II",
+    "unofficial": "Nowhere",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Remains",
+    "help": "Bonus soundtrack track",
+    "game": "Dark Souls II",
+    "unofficial": "Remains",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Bearer of the Curse",
+    "help": "Bonus soundtrack track",
+    "game": "Dark Souls II",
+    "unofficial": "Bearer of the Curse",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Sin and Crowns",
+    "help": "Bonus soundtrack track",
+    "game": "Dark Souls II",
+    "unofficial": "Sin and Crowns",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Premonition",
+    "help": "Opening music",
+    "game": "Dark Souls III",
+    "unofficial": "Premonition",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "DARK SOULS III",
+    "help": "Title screen",
+    "game": "Dark Souls III",
+    "unofficial": "DARK SOULS III",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Prologue",
+    "help": "Opening cinematic",
+    "game": "Dark Souls III",
+    "unofficial": "Prologue",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Firelink Shrine",
+    "help": "Firelink Shrine hub",
+    "game": "Dark Souls III",
+    "unofficial": "Firelink Shrine",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Iudex Gundyr",
+    "help": "Iudex and Champion Gundyr battles",
+    "game": "Dark Souls III",
+    "unofficial": "Champion Gundyr",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Vordt of the Boreal Valley",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Vordt of the Boreal Valley",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Curse-rotted Greatwood",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Curse-rotted Greatwood",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Crystal Sages",
+    "help": "Crystal Sage boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Crystal Sage",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Deacons of the Deep",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Deacons of the Deep",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "High Lord Wolnir",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "High Lord Wolnir",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Pontiff Sulyvahn",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Pontiff Sulyvahn",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Dancer of the Boreal Valley",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Dancer of the Boreal Valley",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Dragonslayer Armour",
+    "help": "Dragonslayer Armour boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Dragonslayer Armor",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Old Demon King",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Old Demon King",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Oceiros, the Consumed King",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Oceiros, the Consumed King",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Ancient Wyvern",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Ancient Wyvern",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Nameless King",
+    "help": "King of the Storm and Nameless King",
+    "game": "Dark Souls III",
+    "unofficial": "Nameless King",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Abyss Watchers",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Abyss Watchers",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Yhorm the Giant",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Yhorm the Giant",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Aldrich, Devourer of Gods",
+    "help": "Boss or combat theme",
+    "game": "Dark Souls III",
+    "unofficial": "Aldrich, Devourer of Gods",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Twin Princes",
+    "help": "Lorian and Lothric boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Lorian and Lothric",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Soul of Cinder",
+    "help": "Final boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Soul of Cinder",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Secret Betrayal",
+    "help": "Alternate Firelink Shrine music",
+    "game": "Dark Souls III",
+    "unofficial": "Secret Betrayal",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Sister Friede",
+    "help": "Ashes of Ariandel boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Sister Friede and Father Ariandel",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Champion's Gravetender",
+    "help": "Ashes of Ariandel boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Champion's Gravetender and Gravetender Greatwolf",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "The Demon Prince",
+    "help": "The Ringed City boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Demon Prince",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Halflight, Spear of the Church",
+    "help": "The Ringed City boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Halflight, Spear of the Church",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Darkeater Midir",
+    "help": "The Ringed City boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Darkeater Midir",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Slave Knight Gael",
+    "help": "The Ringed City boss battle",
+    "game": "Dark Souls III",
+    "unofficial": "Slave Knight Gael",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "For the Dark Soul",
+    "help": "The Ringed City ending music",
+    "game": "Dark Souls III",
+    "unofficial": "For the Dark Soul",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Epilogue",
+    "help": "Ending credits",
+    "game": "Dark Souls III",
+    "unofficial": "Epilogue",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "E3 2015 Debut Trailer",
+    "help": "Trailer music",
+    "game": "Dark Souls III",
+    "unofficial": "E3 2015 Debut Trailer",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Omen",
+    "help": "Opening music",
+    "game": "Bloodborne",
+    "unofficial": "Omen",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "The Night Unfurls",
+    "help": "Title theme",
+    "game": "Bloodborne",
+    "unofficial": "The Night Unfurls",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Hunter's Dream",
+    "help": "Hunter's Dream hub",
+    "game": "Bloodborne",
+    "unofficial": "Hunter's Dream",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "The Hunter",
+    "help": "Father Gascoigne boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Father Gascoigne",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Cleric Beast",
+    "help": "Cleric Beast and Vicar Amelia boss battles",
+    "game": "Bloodborne",
+    "unofficial": "Cleric Beast",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Blood-Starved Beast",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Blood-Starved Beast",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Terror",
+    "help": "Chalice Dungeon boss music",
+    "game": "Bloodborne",
+    "unofficial": "Terror",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Watchers",
+    "help": "Merciless Watchers boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Merciless Watchers",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Hail the Nightmare",
+    "help": "Hypogean Gaol",
+    "game": "Bloodborne",
+    "unofficial": "Hail the Nightmare",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Darkbeast",
+    "help": "Darkbeast Paarl and Loran Darkbeast",
+    "game": "Bloodborne",
+    "unofficial": "Darkbeast Paarl",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "The Witch of Hemwick",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "The Witch of Hemwick",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Amygdala",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Amygdala",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Rom, the Vacuous Spider",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Rom, the Vacuous Spider",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Moonlit Melody",
+    "help": "Hunter's Dream after the Blood Moon",
+    "game": "Bloodborne",
+    "unofficial": "Moonlit Melody",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "The One Reborn",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "The One Reborn",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Micolash, Nightmare Host",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Micolash, Nightmare Host",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Of the Pthumerian Line",
+    "help": "Pthumerian Chalice Dungeon bosses",
+    "game": "Bloodborne",
+    "unofficial": "Of the Pthumerian Line",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Queen of the Vilebloods",
+    "help": "Annalise, Queen of the Vilebloods",
+    "game": "Bloodborne",
+    "unofficial": "Queen of the Vilebloods",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Soothing Hymn",
+    "help": "Upper Cathedral Ward",
+    "game": "Bloodborne",
+    "unofficial": "Soothing Hymn",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Celestial Emissary",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Celestial Emissary",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Ebrietas, Daughter of the Cosmos",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Ebrietas, Daughter of the Cosmos",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Lullaby for Mergo",
+    "help": "Mergo's Wet Nurse boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Mergo's Wet Nurse",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "The First Hunter",
+    "help": "Gehrman boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Gehrman, the First Hunter",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Moon Presence",
+    "help": "Boss or combat theme",
+    "game": "Bloodborne",
+    "unofficial": "Moon Presence",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Bloodborne",
+    "help": "Ending credits",
+    "game": "Bloodborne",
+    "unofficial": "Bloodborne",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Ludwig, the Holy Blade",
+    "help": "The Old Hunters boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Ludwig, the Accursed",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Laurence, the First Vicar",
+    "help": "The Old Hunters boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Laurence, the First Vicar",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Living Failures",
+    "help": "The Old Hunters boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Living Failures",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Lady Maria of the Astral Clocktower",
+    "help": "The Old Hunters boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Lady Maria",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Orphan of Kos",
+    "help": "The Old Hunters boss battle",
+    "game": "Bloodborne",
+    "unofficial": "Orphan of Kos",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Sekiro, the One-armed Wolf",
+    "help": "Title theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Sekiro, the One-armed Wolf",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Rebellion",
+    "help": "Story music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Rebellion",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Emma the Physician",
+    "help": "Emma's theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Emma the Physician",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Ashina Reservoir",
+    "help": "Ashina Reservoir exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Ashina Reservoir",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Divine Heir of the Dragon's Heritage",
+    "help": "Kuro's theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Divine Heir of the Dragon's Heritage",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Knife's Edge",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Knife's Edge",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Ashina's Crisis",
+    "help": "Story music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Ashina's Crisis",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Sculptor of the Dilapidated Temple",
+    "help": "Dilapidated Temple hub",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Sculptor of the Dilapidated Temple",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Ashina Outskirts",
+    "help": "Ashina Outskirts exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Ashina Outskirts",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "A Shinobi's War",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "A Shinobi's War",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "Strength and Discipline",
+    "help": "Miniboss battle music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Strength and Discipline",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Serpent Valley",
+    "help": "Serpent Valley exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Serpent Valley",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Great Serpent",
+    "help": "Great Serpent encounter",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Great Serpent",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "Gyoubu Oniwa",
+    "help": "Gyoubu Masataka Oniwa boss battle",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Gyoubu Masataka Oniwa",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Hirata Estate, Dragonspring River",
+    "help": "Hirata Estate exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Hirata Estate, Dragonspring River",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Approaching Forces",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Approaching Forces",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Up in Flames",
+    "help": "Hirata Estate sequence",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Up in Flames",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "The Phantom Lady Butterfly",
+    "help": "Lady Butterfly boss battle",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Lady Butterfly",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Ashina Castle",
+    "help": "Ashina Castle exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Ashina Castle",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "The Ashina Clan",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "The Ashina Clan",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Genichiro Ashina",
+    "help": "Boss or combat theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Genichiro Ashina",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Sunken Valley",
+    "help": "Sunken Valley exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Sunken Valley",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "Snake Eyes",
+    "help": "Snake Eyes miniboss battles",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Snake Eyes",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Guardian Ape",
+    "help": "Boss or combat theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Guardian Ape",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Senpou Temple, Mt. Kongo",
+    "help": "Senpou Temple exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Senpou Temple, Mt. Kongo",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Seekers",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Seekers",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Altered Form",
+    "help": "Senpou Temple encounter music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Altered Form",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Folding Screen Monkeys",
+    "help": "Boss or combat theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Folding Screen Monkeys",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Children of Rejuvenation",
+    "help": "Divine Child of Rejuvenation",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Children of Rejuvenation",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Mibu Village",
+    "help": "Mibu Village exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Mibu Village",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Thirsting Horde",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Thirsting Horde",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Apparitions",
+    "help": "Apparition miniboss music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Apparitions",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Corrupted Monk",
+    "help": "Corrupted Monk and True Monk boss battles",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "True Corrupted Monk",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Incursion",
+    "help": "Ashina Castle invasion",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Incursion",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "Lone Shadow",
+    "help": "Lone Shadow miniboss battles",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Lone Shadow",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Gentle Blade",
+    "help": "Emma boss battle",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Emma, the Gentle Blade",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Isshin Ashina",
+    "help": "Boss or combat theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Isshin Ashina",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Great Shinobi",
+    "help": "Great Shinobi Owl boss battle",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Great Shinobi Owl",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Fountainhead Palace",
+    "help": "Fountainhead Palace exploration",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Fountainhead Palace",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Okami Lineage",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Okami Lineage",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Great Colored Carp",
+    "help": "Great Colored Carp encounter",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Great Colored Carp",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Old Dragons of the Tree",
+    "help": "Divine Dragon first phase",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Old Dragons of the Tree",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Divine Dragon",
+    "help": "Boss or combat theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Divine Dragon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Overrun",
+    "help": "Ashina during the final invasion",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Overrun",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "The Red Guard",
+    "help": "Combat music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "The Red Guard",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Demon of Hatred",
+    "help": "Boss or combat theme",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Demon of Hatred",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Conspiracy",
+    "help": "Story music",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Conspiracy",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "The Owl",
+    "help": "Owl (Father) boss battle",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Owl (Father)",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Sword Saint",
+    "help": "Isshin, the Sword Saint boss battle",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "Isshin, the Sword Saint",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "End of a Vicious Struggle",
+    "help": "Ending credits",
+    "game": "Sekiro: Shadows Die Twice",
+    "unofficial": "End of a Vicious Struggle",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Elden Ring",
+    "help": "Title screen",
+    "game": "Elden Ring",
+    "unofficial": "Elden Ring",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Opening",
+    "help": "Opening cinematic",
+    "game": "Elden Ring",
+    "unofficial": "Opening",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Character Creation",
+    "help": "Character creation screen",
+    "game": "Elden Ring",
+    "unofficial": "Character Creation",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 219,
+    "name": "Limgrave",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Limgrave",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 220,
+    "name": "Caves",
+    "help": "Cave exploration",
+    "game": "Elden Ring",
+    "unofficial": "Caves",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 221,
+    "name": "Tunnels",
+    "help": "Mining tunnel exploration",
+    "game": "Elden Ring",
+    "unofficial": "Tunnels",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Stormveil Castle",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Stormveil Castle",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 223,
+    "name": "Roundtable Hold",
+    "help": "Roundtable Hold hub",
+    "game": "Elden Ring",
+    "unofficial": "Roundtable Hold",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 224,
+    "name": "Liurnia of the Lakes",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Liurnia of the Lakes",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 225,
+    "name": "Great Underground Rivers",
+    "help": "Siofra and Ainsel River exploration",
+    "game": "Elden Ring",
+    "unofficial": "Great Underground Rivers",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 226,
+    "name": "Eternal City",
+    "help": "Eternal City exploration",
+    "game": "Elden Ring",
+    "unofficial": "Eternal City",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Academy of Raya Lucaria",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Academy of Raya Lucaria",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 228,
+    "name": "Caelid",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Caelid",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 229,
+    "name": "Old Castle",
+    "help": "Castle exploration",
+    "game": "Elden Ring",
+    "unofficial": "Old Castle",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 230,
+    "name": "Altus Plateau",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Altus Plateau",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 231,
+    "name": "Catacombs",
+    "help": "Catacomb exploration",
+    "game": "Elden Ring",
+    "unofficial": "Catacombs",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 232,
+    "name": "Leyndell, Royal Capital",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Leyndell, Royal Capital",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 233,
+    "name": "Subterranean Shunning-Grounds",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Subterranean Shunning-Grounds",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 234,
+    "name": "Mt. Gelmir",
+    "help": "Mt. Gelmir exploration",
+    "game": "Elden Ring",
+    "unofficial": "Mount Gelmir",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 235,
+    "name": "Volcano Manor",
+    "help": "Volcano Manor hub",
+    "game": "Elden Ring",
+    "unofficial": "Volcano Manor",
+    "tags": [
+      "City"
+    ]
+  },
+  {
+    "id": 236,
+    "name": "Prison Town",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Prison Town",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 237,
+    "name": "Mountaintops of Giants",
+    "help": "Mountaintops of the Giants exploration",
+    "game": "Elden Ring",
+    "unofficial": "Mountaintops of the Giants",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 238,
+    "name": "Divine Tower",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Divine Tower",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "Crumbling Farum Azula",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Crumbling Farum Azula",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 240,
+    "name": "Consecrated Snowfield",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Consecrated Snowfield",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 241,
+    "name": "Miquella's Haligtree",
+    "help": "Area theme",
+    "game": "Elden Ring",
+    "unofficial": "Miquella's Haligtree",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 242,
+    "name": "Elphael",
+    "help": "Elphael, Brace of the Haligtree",
+    "game": "Elden Ring",
+    "unofficial": "Elphael",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 243,
+    "name": "Formidable Foe I",
+    "help": "Generic boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Formidable Foe I",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 244,
+    "name": "Formidable Foe II",
+    "help": "Generic boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Formidable Foe II",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "Invader",
+    "help": "NPC invasion music",
+    "game": "Elden Ring",
+    "unofficial": "Invader",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Old Warriors",
+    "help": "Generic boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Old Warriors",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 247,
+    "name": "Erdtree Knights",
+    "help": "Knight boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Erdtree Knights",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 248,
+    "name": "Fallen Knights",
+    "help": "Knight boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Fallen Knights",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 249,
+    "name": "The Immured",
+    "help": "Generic boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "The Immured",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 250,
+    "name": "The Accursed",
+    "help": "Generic boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "The Accursed",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 251,
+    "name": "Grave Wardens",
+    "help": "Generic boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Grave Wardens",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 252,
+    "name": "Death's Kindred",
+    "help": "Death-related boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Death's Kindred",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 253,
+    "name": "Dragon",
+    "help": "Flying dragon boss battles",
+    "game": "Elden Ring",
+    "unofficial": "Dragon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 254,
+    "name": "Fallingstar Beast",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Fallingstar Beast",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 255,
+    "name": "Red Wolf of Radagon",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Red Wolf of Radagon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 256,
+    "name": "Erdtree Avatar",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Erdtree Avatar",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 257,
+    "name": "Godskin Apostles",
+    "help": "Godskin Apostle, Noble and Duo battles",
+    "game": "Elden Ring",
+    "unofficial": "Godskin Duo",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 258,
+    "name": "Black Knives",
+    "help": "Black Knife Assassin battles",
+    "game": "Elden Ring",
+    "unofficial": "Black Knife Assassin",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 259,
+    "name": "Margit, the Fell Omen",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Margit, the Fell Omen",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 260,
+    "name": "Omen Illusion",
+    "help": "Omen boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Omen Illusion",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 261,
+    "name": "Lord's Apparition",
+    "help": "Golden shade of Godfrey boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Godfrey, Golden Shade",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 262,
+    "name": "Regal Ancestor Spirit",
+    "help": "Ancestor Spirit boss battles",
+    "game": "Elden Ring",
+    "unofficial": "Regal Ancestor Spirit",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 263,
+    "name": "Astel, Naturalborn of the Void",
+    "help": "Astel boss battles",
+    "game": "Elden Ring",
+    "unofficial": "Astel, Naturalborn of the Void",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 264,
+    "name": "Ancient Dragon Lansseax",
+    "help": "Ancient dragon boss battles",
+    "game": "Elden Ring",
+    "unofficial": "Ancient Dragon Lansseax",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 265,
+    "name": "Lichdragon Fortissax",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Lichdragon Fortissax",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 266,
+    "name": "Song of Lament",
+    "help": "Chanting Winged Dames",
+    "game": "Elden Ring",
+    "unofficial": "Harpy Song",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 267,
+    "name": "Morgott, the Omen King",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Morgott, the Omen King",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 268,
+    "name": "Bloody Fingers",
+    "help": "Bloody Finger encounters",
+    "game": "Elden Ring",
+    "unofficial": "Bloody Fingers",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 269,
+    "name": "Mohg, Lord of Blood",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Mohg, Lord of Blood",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 270,
+    "name": "Godrick the Grafted",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Godrick the Grafted",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 271,
+    "name": "Malenia, Blade of Miquella",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Malenia, Blade of Miquella",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 272,
+    "name": "Song of Honor",
+    "help": "Redmane Castle festival singing",
+    "game": "Elden Ring",
+    "unofficial": "Song of Honour",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 273,
+    "name": "Starscourge Radahn",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Starscourge Radahn",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 274,
+    "name": "Recusants",
+    "help": "Recusant encounter music",
+    "game": "Elden Ring",
+    "unofficial": "Recusants",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 275,
+    "name": "God-Devouring Serpent",
+    "help": "Rykard boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Rykard, Lord of Blasphemy",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 276,
+    "name": "Rennala, Queen of the Full Moon",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Rennala, Queen of the Full Moon",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 277,
+    "name": "Fire Giant",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Fire Giant",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 278,
+    "name": "Beast Clergyman",
+    "help": "Maliketh boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Maliketh, the Black Blade",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 279,
+    "name": "Dragonlord Placidusax",
+    "help": "Boss or combat theme",
+    "game": "Elden Ring",
+    "unofficial": "Dragonlord Placidusax",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 280,
+    "name": "Godfrey, First Elden Lord",
+    "help": "Godfrey and Hoarah Loux battle",
+    "game": "Elden Ring",
+    "unofficial": "Hoarah Loux",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 281,
+    "name": "The Final Battle",
+    "help": "Radagon and Elden Beast final battle",
+    "game": "Elden Ring",
+    "unofficial": "Radagon / Elden Beast",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 282,
+    "name": "Ending",
+    "help": "Ending credits",
+    "game": "Elden Ring",
+    "unofficial": "Ending",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 283,
+    "name": "Gravesite Plain",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Gravesite Plain",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 284,
+    "name": "Gravesite Plain at Night",
+    "help": "DLC nighttime area theme",
+    "game": "Elden Ring",
+    "unofficial": "Gravesite Plain at Night",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 285,
+    "name": "Belurat, Tower Settlement",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Belurat, Tower Settlement",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 286,
+    "name": "Ruined Forge",
+    "help": "DLC dungeon theme",
+    "game": "Elden Ring",
+    "unofficial": "Ruined Forge",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 287,
+    "name": "Gaol",
+    "help": "DLC dungeon theme",
+    "game": "Elden Ring",
+    "unofficial": "Gaol",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 288,
+    "name": "Catacombs of the Shadow Realm",
+    "help": "DLC dungeon theme",
+    "game": "Elden Ring",
+    "unofficial": "Catacombs of the Shadow Realm",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 289,
+    "name": "Castle Ensis",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Castle Ensis",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 290,
+    "name": "Scadu Altus",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Scadu Altus",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 291,
+    "name": "Scadu Altus at Night",
+    "help": "DLC nighttime area theme",
+    "game": "Elden Ring",
+    "unofficial": "Scadu Altus at Night",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 292,
+    "name": "Shadow Keep",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Shadow Keep",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 293,
+    "name": "The Fringe",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "The Fringe",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 294,
+    "name": "Stone Coffin Fissure",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Stone Coffin Fissure",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 295,
+    "name": "Finger Ruins",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Finger Ruins",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 296,
+    "name": "Abyssal Woods",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Abyssal Woods",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 297,
+    "name": "Midra's Manse",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Midra's Manse",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 298,
+    "name": "Jagged Peak",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Jagged Peak",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 299,
+    "name": "Ancient Ruins of Rauh",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Ancient Ruins of Rauh",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 300,
+    "name": "Ancient Ruins of Rauh at Night",
+    "help": "DLC nighttime area theme",
+    "game": "Elden Ring",
+    "unofficial": "Ancient Ruins of Rauh at Night",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 301,
+    "name": "Enir-Ilim",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Enir-Ilim",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 302,
+    "name": "Shaman Village",
+    "help": "DLC area theme",
+    "game": "Elden Ring",
+    "unofficial": "Shamaness Village",
+    "tags": [
+      "Dungeon"
+    ]
+  },
+  {
+    "id": 303,
+    "name": "Dangerous Captive",
+    "help": "DLC boss battle music",
+    "game": "Elden Ring",
+    "unofficial": "Dangerous Captive",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 304,
+    "name": "Death Knight",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Death Knight",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 305,
+    "name": "Elder Inquisitor",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Jori, Elder Inquisitor",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 306,
+    "name": "Divine Beast Dancing Lion",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Divine Beast Dancing Lion",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 307,
+    "name": "The Twin Moon Knight",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Rellana, Twin Moon Knight",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 308,
+    "name": "The Scadutree Avatar",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Scadutree Avatar",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 309,
+    "name": "The Putrescent Knight",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Putrescent Knight",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 310,
+    "name": "The Saint of the Bud",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Romina, Saint of the Bud",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 311,
+    "name": "The Enchantment Breaks",
+    "help": "DLC event music",
+    "game": "Elden Ring",
+    "unofficial": "The Enchantment Breaks",
+    "tags": [
+      "Event"
+    ]
+  },
+  {
+    "id": 312,
+    "name": "Those United in Common Cause",
+    "help": "Leda and allies battle",
+    "game": "Elden Ring",
+    "unofficial": "Needle Knight Leda and Allies",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 313,
+    "name": "The Lord of Frenzied Flame",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Midra, Lord of Frenzied Flame",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 314,
+    "name": "Bayle the Dread",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Bayle the Dread",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 315,
+    "name": "The Mother of Fingers",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Metyr, Mother of Fingers",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 316,
+    "name": "Messmer, the Impaler",
+    "help": "DLC boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Messmer the Impaler",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 317,
+    "name": "The Promised Consort",
+    "help": "DLC final boss battle",
+    "game": "Elden Ring",
+    "unofficial": "Promised Consort Radahn",
+    "tags": [
+      "Battle"
+    ]
+  },
+  {
+    "id": 318,
+    "name": "St. Trina",
+    "help": "DLC St. Trina theme",
+    "game": "Elden Ring",
+    "unofficial": "Saint Trina",
+    "tags": [
+      "Event"
+    ]
   }
 ]
