@@ -3,11 +3,6 @@ const allTags = [];
 
 // You can remove the attributes "tags" if you set allTags to []
 var musicNameList = [
-  //// Etrian Odyssey 1
-  // https://vgmdb.net/album/4418
-  // Source to unofficial names: 
-  // - https://www.squareenixmusic.com/albums/s/sekaiju.shtml
-  // - https://www.youtube.com/playlist?list=PLFABB402B4A9DA2B9
   {
     "id": 0,
     "name": "Demon's Souls",
