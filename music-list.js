@@ -195,20 +195,14 @@ var musicNameList = [
     unofficial: "Return to Slumber",
     tags: ["Event"]
   },
-
-  //// Demon's Souls (2009) - additional in-game music
-  // https://www.reddit.com/r/demonssouls/comments/k1k8pd
   {
     id: 24,
-    name: "Souls of Mist",
+    name: "Character Creation",
     help: "",
     game: "Demon's Souls (2009)",
     unofficial: "Character Creation",
     tags: ["Event"]
   },
-
-  //// Dark Souls - base game and Artorias of the Abyss
-  // https://gamemusic.bn-ent.net/en/release/895/
   {
     id: 25,
     name: "Prologue",
