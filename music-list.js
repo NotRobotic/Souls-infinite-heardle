@@ -8,7 +8,6 @@ var musicNameList = [
   // Source to unofficial names: 
   // - https://www.squareenixmusic.com/albums/s/sekaiju.shtml
   // - https://www.youtube.com/playlist?list=PLFABB402B4A9DA2B9
-[
   {
     "id": 0,
     "name": "Demon's Souls",
