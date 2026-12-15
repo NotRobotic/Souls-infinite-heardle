@@ -4298,7 +4298,7 @@ var app = (function () {
     if (!namesNotUsed.includes(1)) {
       names.push(music.unofficial)
     }
-    return [...new Set(names)].join("/") + " [" + music.help + "] - " + music.game
+    return [...new Set(names)].join("/") + " - " + music.game
   }
 
   function getGameOrArtistFromMusicName(musicNameList) {
