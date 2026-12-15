@@ -3191,13 +3191,11 @@ var musicNameList = [
     ]
   },
   {
-    "id": 318,
-    "name": "St. Trina",
-    "help": "DLC St. Trina theme",
-    "game": "Elden Ring",
-    "unofficial": "Saint Trina",
-    "tags": [
-      "Event"
-    ]
+    id: 318,
+    name: "St. Trina",
+    help: "DLC St. Trina theme",
+    game: "Elden Ring",
+    unofficial: "Saint Trina",
+    tags: ["Event"]
   }
 ];
